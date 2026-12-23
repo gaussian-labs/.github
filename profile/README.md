@@ -8,7 +8,7 @@
 
 ---
 
-## Flagship Open-Source Project: [Piton](https://github.com/gaussian-labs/piton) (`v0.5.1`, MIT)
+## Flagship Open-Source Project: [Piton](https://github.com/gaussian-labs/piton) (`v0.5.6`, MIT)
 
 [![PyPI](https://img.shields.io/pypi/v/piton-cli?color=f97316&label=PyPI)](https://pypi.org/project/piton-cli/)
 [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-Piton%20Action-0b0d12?logo=github)](https://github.com/marketplace/actions/piton-mcp-lockfile-ai-agent-supply-chain-gate)
